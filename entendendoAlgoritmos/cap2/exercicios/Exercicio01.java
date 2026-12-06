@@ -1,5 +1,5 @@
 // https://www.arquivodecodigos.com.br/dicas_truques_categoria2.php?linguagem=2&categoria1=41&categoria2=130
-package cap2.exercicios;
+package entendendoAlgoritmos.cap2.exercicios;
 
 public class Exercicio01 {
     public static void contarRecursivamente(int n){

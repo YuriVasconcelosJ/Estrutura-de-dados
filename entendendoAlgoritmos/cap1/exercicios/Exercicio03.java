@@ -1,4 +1,4 @@
-package cap1;
+package entendendoalgoritmos.cap1.exercicios;
 
 // https://leetcode.com/problems/missing-number
 

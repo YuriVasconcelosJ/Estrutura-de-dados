@@ -1,4 +1,4 @@
-package cap3;
+package entendendoAlgoritmos.cap3;
 
 public class recursividade {
 

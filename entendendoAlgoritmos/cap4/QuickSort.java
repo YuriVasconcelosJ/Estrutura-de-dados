@@ -1,4 +1,4 @@
-package cap4;
+package entendendoAlgoritmos.cap4;
 
 import java.util.Arrays;
 

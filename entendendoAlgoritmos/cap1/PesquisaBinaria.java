@@ -1,4 +1,4 @@
-package cap1;
+package entendendoAlgoritmos.cap1;
 
 public class PesquisaBinaria {
 

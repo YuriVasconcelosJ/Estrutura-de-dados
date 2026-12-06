@@ -1,4 +1,4 @@
-package cap1;
+package entendendoalgoritmos.cap1.exercicios;
 
 public class Exercicio01 {
 
